@@ -1,0 +1,17 @@
+.banner {
+    background-image: url("./asset/image/Gerbang\ Masuk\ SMK\ Negeri\ 4\ Tasikmalaya\ \(1\).png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 20%;
+    padding-bottom: 20%;
+    color: #fff;
+}
+
+section {
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+
+.service-box .box .service i {
+    font-size: 30px;
+}
